@@ -43,9 +43,7 @@ Suspicious or missing values are flagged or set aside in separate cleaned column
 
 
 
-## [2026-11-11] — Application Data: Initial Power Query Cleaning
-
-### Work Completed
+\#[2026-11-11] 
 
 The application table (`Basvurular`) was imported into Power Query for data quality checks and cleaning.
 
@@ -61,13 +59,13 @@ Completed checks and transformations:
 - Set the cleaned amount column to Decimal Number.
 - Created `Control_Tarih` to validate the chronological relationship between application and decision dates.
 
-### Findings
+\# Findings
 
 - 13 applications were correctly classified as pending with missing decision dates.
 - 6 applications had decision dates earlier than their application dates and were flagged for review.
 - 1,161 records passed the date consistency check.
 
-### Data Integrity Approach
+\# Data Integrity Approach
 
 - Original source columns were retained.
 - Suspicious dates and amounts were flagged rather than automatically corrected.
