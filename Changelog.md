@@ -72,11 +72,11 @@ Completed checks and transformations:
 - No missing values were filled using estimated amounts.
 - Cross-table reference integrity checks have not yet been completed.
 
-# [2026-11-13]
+\# [2026-11-13]
 
 The credit table (`Krediler`) was imported into Power Query for data quality checks, cleaning, and cross-table validation.
 
-## Completed Checks and Transformations
+\# Completed Checks and Transformations
 
 - Reviewed 803 credit records across 18 columns.
 - Checked the uniqueness of `KrediNo` and `BasvuruNo`. No duplicate identifiers were detected.
@@ -91,7 +91,7 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 - Created `Rate_Usage_Talep` to calculate the ratio between disbursed and requested amounts.
 - Created additional control columns to identify unusual differences between disbursed amounts and current principal balances, and between overdue amounts and days past due.
 
-## Findings
+\# Findings
 
 - 7 branch-code formatting inconsistencies were corrected.
 - 4 interest rates required scale correction; 2 zero rates were set aside as null.
@@ -103,7 +103,7 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 - 3 loans were linked to applications with a rejected decision status.
 - All customer references in the credit table matched records in `Musteriler_v2`.
 
-## Data Integrity Approach
+\# Data Integrity Approach
 
 - Original source columns were retained.
 - Cleaned values were stored in separate columns where appropriate.
