@@ -40,6 +40,7 @@ Credit-Risk-Case-Study/
 │   ├── data-cleaning/
 │   └── findings/
 ├── power-query/
+├── Changelog.md
 └── README.md
 ```
 
