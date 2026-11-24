@@ -109,6 +109,9 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 - Cross-table checks were performed without flattening the original data structure.
 
 
+## [2026-11-24] — Payment History Data: Power Query Cleaning
+
+### Completed Checks and Transformations
 \# [2026-11-24] — Payment History Data: Power Query Cleaning
 
 .
@@ -128,8 +131,7 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 - Created `TemizOdemeKanali`, replacing null payment channel values with `"Ödeme Yok"` while preserving the original `OdemeKanali` column.
 - Created `TemizAciklama`, replacing null descriptions with `"Açıklama Yok"` while preserving the original `Aciklama` column.
 
-
-\# Findings
+### Findings
 
 - The payment history dataset was reduced from 10,766 to 10,751 records after duplicate removal.
 - All 10,751 remaining `OdemeID` values were verified as unique.
@@ -142,3 +144,17 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 - One additional unpaid-looking record was associated with an orphan loan reference and was therefore classified separately under the missing credit reference category.
 - 319 records had null payment channel values and were labeled `"Ödeme Yok"` in the cleaned column.
 - 10,384 records had null descriptions, while 48 records were marked as `"Erken Kapama"` and 319 as `"Ödenmedi"`.
+
+
+## [2026-11-24] — Overdue Payments Data: Power Query Cleaning
+
+### Work Completed
+
+- Completed data quality checks, including data types, trimming, and uniqueness validation.
+- Recalculated overdue days and created validation columns for overdue categories and collection team assignments.
+- Identified and flagged zero-day overdue records as business-rule exceptions.
+- Evaluated overdue collection statuses and null values.
+- Performed cross-table reconciliation with loan, customer, and payment history datasets.
+- Verified loan, customer, and installment references.
+- Reconciled overdue amounts and collection dates with payment history records.
+
