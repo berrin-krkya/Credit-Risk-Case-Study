@@ -1,7 +1,4 @@
 ## CHANGELOG
-
-
-
 All notable changes to this project are documented in this file.
 
 
@@ -115,6 +112,12 @@ The credit table (`Krediler`) was imported into Power Query for data quality che
 ## [2026-11-24] — Payment History Data: Power Query Cleaning
 
 ### Completed Checks and Transformations
+\# [2026-11-24] — Payment History Data: Power Query Cleaning
+
+.
+
+
+\# Completed Checks and Transformations
 
 - Reviewed 10,766 payment history records across 9 columns.
 - Identified 15 duplicate `OdemeID` entries (30 records forming 15 duplicate pairs) and removed the duplicate rows, reducing the dataset to 10,751 records.
